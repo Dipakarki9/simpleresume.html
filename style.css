@@ -1,0 +1,43 @@
+
+.box{
+    background-color: rgb(250, 244, 230);
+    width:50%;
+    margin: 20px auto;
+    padding: 40px;
+    border:2px solid rgb(111, 111, 111);
+    font-family:'Times New Roman', Times, serif;
+}
+.profile{
+    
+    border-radius: 50%;
+    border:2px solid black;
+    
+}
+#personal{
+text-decoration:underline;
+}
+.table{
+    width:90%;
+    border-collapse: collapse;
+
+}
+.table,th,td{
+    border: 1px solid black;
+    padding: 6px;
+}
+footer{
+    text-align: center;
+    font-size: 14px;
+}
+.unorder{
+    list-style-type: square;
+}
+#about{
+    text-decoration: underline;
+}
+#education{
+    text-decoration: underline;
+}
+.skill{
+    text-decoration: underline;
+}
